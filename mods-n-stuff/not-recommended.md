@@ -47,7 +47,6 @@ This list assumes that you're already using every mod this guide recommends. Fur
 | Recipe Essentials | Mostly Redundant with FastFurnace, FastWorkbench and FastSuite |
 | Redirected | Compatibility issues, negligible performance improvement |
 | Saturn | Redundant with ModernFix, negligible performance improvement |
-| ScalableLux | Not necessary for the average player |
 | Smooth Chunk Save | Redundant with C2ME, stops saving when MSPT >50 |
 | Sodium Leaf Culling | Redundant with More Culling |
 | Structure Essentials | Redundant with BiomeSpy |
