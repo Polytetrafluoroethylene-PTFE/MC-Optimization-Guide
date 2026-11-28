@@ -80,6 +80,7 @@ This list assumes that you're already using every mod this guide recommends. Fur
 | Does It Tick? | Redundant as Vanilla has a simulation distance option |
 | DoesPotatoTick? | Redundant as Vanilla has a simulation distance option |
 | Dynamic View | Mostly redundant with Immersive Optimization |
+| Enhanced Block Entities | Redundant with Optimized Block Entities |
 | EnlightenedBlockEntities | Redundant with Optimized Block Entities |
 | FastAnim | Negligible performance improvement |
 | Fast Async World Save | Redundant and partially incompatible with C2ME |
