@@ -24,6 +24,7 @@ This list assumes that you're already using every mod this guide recommends. Fur
 | Does It Tick? | Redundant as Vanilla has a simulation distance option |
 | DoesPotatoTick? | Redundant as Vanilla has a simulation distance option |
 | Dynamic View | Mostly redundant with Immersive Optimization |
+| Enhanced Block Entities Reloaded | Redundant with Optimized Block Entities |
 | Fast Async World Save | Redundant and partially incompatible with C2ME |
 | FastChest | Redundant with Enhanced Block Entities |
 | FastEvent | Negligible performance improvement, abandoned |
@@ -79,6 +80,7 @@ This list assumes that you're already using every mod this guide recommends. Fur
 | Does It Tick? | Redundant as Vanilla has a simulation distance option |
 | DoesPotatoTick? | Redundant as Vanilla has a simulation distance option |
 | Dynamic View | Mostly redundant with Immersive Optimization |
+| EnlightenedBlockEntities | Redundant with Optimized Block Entities |
 | FastAnim | Negligible performance improvement |
 | Fast Async World Save | Redundant and partially incompatible with C2ME |
 | FastBoot | Redundant with ModernFix |
@@ -93,6 +95,7 @@ This list assumes that you're already using every mod this guide recommends. Fur
 | Icterine | Redundant with Cerulean |
 | Ksyxis | Removes spawn chunks |
 | lazy-language-loader | Redundant with Language Reload |
+| Legendary Block Entities | Redundant with Optimized Block Entities |
 | MemoryLeakFix | Redundant, Mojang fixed most of the memory leaks |
 | Methane | Disables light calculations, breaks Vanilla parity, incompatible with Starlight |
 | Noisium | Negligible performance improvement |
