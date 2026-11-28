@@ -12,6 +12,7 @@ This list assumes that you're already using every mod this guide recommends. Fur
 | Bedrodium/Bocchium | Negligible performance improvement, mostly redundant with Sodium/Embeddium |
 | Better Beds | Redundant with Enhanced Block Entities |
 | Better Biome Reblend | Redundant with Sodium |
+| Better Block Entities | Redundant with Optimized Block Entities |
 | Better Chunk Loading | May cause issues [[1]](https://github.com/FiniteReality/embeddium/wiki/Compatibility#other-known-incompatibilities) |
 | Better FPS - Render Distance | Might decrease fps on lower render distances, might cause visual bugs |
 | Chunk Sending | Redundant with Krypton/Krypton Reno |
@@ -24,6 +25,8 @@ This list assumes that you're already using every mod this guide recommends. Fur
 | Does It Tick? | Redundant as Vanilla has a simulation distance option |
 | DoesPotatoTick? | Redundant as Vanilla has a simulation distance option |
 | Dynamic View | Mostly redundant with Immersive Optimization |
+| Enhanced Block Entities | Redundant with Optimized Block Entities |
+| Enhanced Block Entities Reloaded | Redundant with Optimized Block Entities |
 | Fast Async World Save | Redundant and partially incompatible with C2ME |
 | FastChest | Redundant with Enhanced Block Entities |
 | FastEvent | Negligible performance improvement, abandoned |
@@ -44,7 +47,6 @@ This list assumes that you're already using every mod this guide recommends. Fur
 | Recipe Essentials | Mostly Redundant with FastFurnace, FastWorkbench and FastSuite |
 | Redirected | Compatibility issues, negligible performance improvement |
 | Saturn | Redundant with ModernFix, negligible performance improvement |
-| ScalableLux | Not necessary for the average player |
 | Smooth Chunk Save | Redundant with C2ME, stops saving when MSPT >50 |
 | Sodium Leaf Culling | Redundant with More Culling |
 | Structure Essentials | Redundant with BiomeSpy |
@@ -79,6 +81,8 @@ This list assumes that you're already using every mod this guide recommends. Fur
 | Does It Tick? | Redundant as Vanilla has a simulation distance option |
 | DoesPotatoTick? | Redundant as Vanilla has a simulation distance option |
 | Dynamic View | Mostly redundant with Immersive Optimization |
+| Enhanced Block Entities | Redundant with Optimized Block Entities |
+| EnlightenedBlockEntities | Redundant with Optimized Block Entities |
 | FastAnim | Negligible performance improvement |
 | Fast Async World Save | Redundant and partially incompatible with C2ME |
 | FastBoot | Redundant with ModernFix |
@@ -93,6 +97,7 @@ This list assumes that you're already using every mod this guide recommends. Fur
 | Icterine | Redundant with Cerulean |
 | Ksyxis | Removes spawn chunks |
 | lazy-language-loader | Redundant with Language Reload |
+| Legendary Block Entities | Redundant with Optimized Block Entities |
 | MemoryLeakFix | Redundant, Mojang fixed most of the memory leaks |
 | Methane | Disables light calculations, breaks Vanilla parity, incompatible with Starlight |
 | Noisium | Negligible performance improvement |
@@ -293,7 +298,7 @@ This list assumes that you're already using every mod this guide recommends. Fur
 | Homoium | Negligible performance improvement |
 | Ksyxis | Removes spawn chunks, redundant with UniversalTweaks |
 | Performant | No performance improvement (latest version), slows down parts of the game to "improve" performance |
-| Phosphor | Redundant with Alfheim |
+| Phosphor | Redundant with Pulsar Lighting Engine |
 | Redirectionor [Retro] | Compatibility issues, negligible performance improvement |
 | TexFix | Redundant with Chibi |
 | VanillaFix | Redundant with Chibi |
