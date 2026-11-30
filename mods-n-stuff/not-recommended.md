@@ -10,7 +10,7 @@ This list assumes that you're already using every mod this guide recommends. Fur
 | AI Improvements | Isn't as significant in 1.15+ as in older versions, use Lithium/Radium instead |
 | Async | Compatibility issues, contains AI-generated code |
 | Bedrodium/Bocchium | Negligible performance improvement, mostly redundant with Sodium/Embeddium |
-| Better Beds | Redundant with Enhanced Block Entities |
+| Better Beds | Redundant with Optimized Block Entities |
 | Better Biome Reblend | Redundant with Sodium |
 | Better Block Entities | Redundant with Optimized Block Entities |
 | Better Chunk Loading | May cause issues [[1]](https://github.com/FiniteReality/embeddium/wiki/Compatibility#other-known-incompatibilities) |
@@ -28,7 +28,8 @@ This list assumes that you're already using every mod this guide recommends. Fur
 | Enhanced Block Entities | Redundant with Optimized Block Entities |
 | Enhanced Block Entities Reloaded | Redundant with Optimized Block Entities |
 | Fast Async World Save | Redundant and partially incompatible with C2ME |
-| FastChest | Redundant with Enhanced Block Entities |
+| FastChest | Redundant with Optimized Block Entities |
+| FastChest Revived | Redundant with Optimized Block Entities |
 | FastEvent | Negligible performance improvement, abandoned |
 | Faster Random | Breaks Vanilla Parity |
 | FeyTweaks | Mostly redundant with ImmediatelyFast |
@@ -65,7 +66,7 @@ This list assumes that you're already using every mod this guide recommends. Fur
 |:---:|:---:|
 | AI Improvements | Isn't as significant in 1.15+ as in older versions, use Lithium/Radium and/or Mobtimizations instead |
 | Bedrodium/Bocchium | Negligible performance improvement, mostly redundant with Sodium/Embeddium |
-| Better Beds | Redundant with Enhanced Block Entities |
+| Better Beds | Redundant with Optimized Block Entities |
 | Better Biome Reblend | Redundant with Sodium/Embeddium |
 | Better Chunk Loading | May cause issues [[1]](https://github.com/FiniteReality/embeddium/wiki/Compatibility#other-known-incompatibilities) |
 | Better FPS - Render Distance | Might decrease fps on lower render distances, might cause visual bugs |
@@ -86,7 +87,8 @@ This list assumes that you're already using every mod this guide recommends. Fur
 | FastAnim | Negligible performance improvement |
 | Fast Async World Save | Redundant and partially incompatible with C2ME |
 | FastBoot | Redundant with ModernFix |
-| FastChest | Redundant with Enhanced Block Entities |
+| FastChest | Redundant with Optimized Block Entities |
+| FastChest Revived | Redundant with Optimized Block Entities |
 | Fastload | Compatibility issues |
 | FastEvent | Negligible performance improvement, abandoned |
 | Faster Random | Breaks Vanilla Parity |
@@ -132,7 +134,7 @@ This list assumes that you're already using every mod this guide recommends. Fur
 |:---:|:---:|
 | AI Improvements | Isn't as significant in 1.15+ as in older versions, use Lithium/RoadRunner/Radium and/or Mobtimizations instead |
 | Bedrodium/Bocchium | Negligible performance improvement, mostly redundant with Sodium/Embeddium |
-| Better Beds | Redundant with Enhanced Block Entities |
+| Better Beds | Redundant with Enhanced Block Entities Reloaded |
 | Better Biome Blend | Redundant with Sodium/Embeddium |
 | Better Chunk Loading | May cause issues [[1]](https://github.com/FiniteReality/embeddium/wiki/Compatibility#other-known-incompatibilities) |
 | Better FPS - Render Distance | Might decrease fps on lower render distances, might cause visual bugs |
@@ -147,10 +149,13 @@ This list assumes that you're already using every mod this guide recommends. Fur
 | Dimensional Threading | Compatibility issues, bugs |
 | Does It Tick? | Redundant as Vanilla has a simulation distance option |
 | DoesPotatoTick? | Redundant as Vanilla has a simulation distance option |
+| Enhanced Block Entities | Redundant with Enhanced Block Entities Reloaded |
+| Enhanced Block Entities Reforged | Redundant with Enhanced Block Entities Reloaded |
 | FastAnim | Negligible performance improvement |
 | Fast Async World Save | Redundant and partially incompatible with C2ME |
 | FastBoot | Redundant with ModernFix |
-| FastChest | Redundant with Enhanced Block Entities |
+| FastChest | Redundant with Enhanced Block Entities Reloaded |
+| FastChest Revived | Redundant with Enhanced Block Entities Reloaded |
 | FastEvent | Negligible performance improvement, abandoned |
 | Fastload | Compatibility issues |
 | Faster Random | Breaks Vanilla Parity |
@@ -191,7 +196,7 @@ This list assumes that you're already using every mod this guide recommends. Fur
 |:---:|:---:|
 | AI Improvements | Isn't as significant in 1.15+ as in older versions, use Lithium/Radium/Canary and/or Mobtimizations instead |
 | Bedrodium/Bocchium | Negligible performance improvement, mostly redundant with Sodium/Embeddium |
-| Better Beds | Redundant with Enhanced Block Entities |
+| Better Beds | Redundant with Enhanced Block Entities Reloaded |
 | Better Biome Blend | Redundant with Sodium/Embeddium |
 | Better Chunk Loading | May cause issues [[1]](https://github.com/FiniteReality/embeddium/wiki/Compatibility#other-known-incompatibilities) |
 | Better FPS - Render Distance | Might decrease fps on lower render distances, might cause visual bugs |
@@ -204,9 +209,12 @@ This list assumes that you're already using every mod this guide recommends. Fur
 | Dimensional Threading | Compatibility issues, bugs |
 | Does It Tick? | Redundant as Vanilla has a simulation distance option |
 | DoesPotatoTick? | Redundant as Vanilla has a simulation distance option |
+| Enhanced Block Entities | Redundant with Enhanced Block Entities Reloaded |
+| Enhanced Block Entities Reforged | Redundant with Enhanced Block Entities Reloaded |
 | Fast Async World Save | Redundant and partially incompatible with C2ME |
 | FastBoot | Redundant with ModernFix |
-| FastChest | Redundant with Enhanced Block Entities |
+| FastChest | Redundant with Enhanced Block Entities Reloaded |
+| FastChest Revived | Redundant with Enhanced Block Entities Reloaded |
 | FastEvent | Negligible performance improvement, abandoned |
 | Fastload | Compatibility issues |
 | FeyTweaks | Mostly redundant with ImmediatelyFast |
@@ -244,7 +252,7 @@ This list assumes that you're already using every mod this guide recommends. Fur
 |:---:|:---:|
 | AI Improvements | Isn't as significant in 1.15+ as in older versions, use Lithium/RoadRunner instead |
 | Bocchium | Negligible performance improvement, mostly redundant with Sodium/Embeddium |
-| Better Beds | Redundant with Enhanced Block Entities |
+| Better Beds | Redundant with Enhanced Block Entities Reloaded |
 | Better Biome Blend | Redundant with Sodium/Embeddium |
 | Better FPS - Render Distance | Might decrease fps on lower render distances, might cause visual bugs |
 | Chlorine | Redundant with Embeddium | 
@@ -252,9 +260,11 @@ This list assumes that you're already using every mod this guide recommends. Fur
 | Client Crafting | Mostly Redundant with FastFurnace, FastWorkbench and FastSuite |
 | Dashloader | Redundant with ModernFix |
 | Dimensional Threading | Compatibility issues, bugs |
-| EBE Backforged | Not compatible with ModernFix |
+| EBE Backforged | Redundant with Enhanced Block Entities Reloaded, not compatible with ModernFix |
+| Enhanced Block Entities | Redundant with Enhanced Block Entities Reloaded |
 | FastBoot | Redundant with ModernFix |
-| FastChest | Redundant with Enhanced Block Entities |
+| FastChest | Redundant with Enhanced Block Entities Reloaded |
+| FastChest Revived | Redundant with Enhanced Block Entities Reloaded |
 | FastEvent | Negligible performance improvement, abandoned |
 | FPS Boost | Fake mod, doesn't provide any performance improvements |
 | Francium | Negligible performance improvement |
