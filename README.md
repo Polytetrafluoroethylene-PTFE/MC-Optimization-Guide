@@ -3,7 +3,7 @@
 > 
 > This repository was created on 13/01/26 after the original creator’s account was deleted.  
 > All credit goes to **Radk6**.  
-> This fork (try) keeps the guide active after the original repo was deleted.
+> This fork attempts to keep the guide active after the original repo was deleted.
 > This repository uses the latest version of the original repository (fortunately, I synced my fork the day before its deletion).
 > I will try to maintain it.
 
@@ -13,7 +13,7 @@
 The end-all, be-all optimization guide for various Minecraft versions.
 
 **NOTE:**
-This guide only covers performance mods that are deemed "necessary", so duplicate mods that do the same thing (eg. Rubidium and Embeddium, Radon and Starlight, etc.) won't be included.
+This guide only covers performance mods that are deemed "necessary", so duplicate mods that do the same thing (e.g. Rubidium and Embeddium, Radon and Starlight, etc.) won't be included.
 
 It also takes a fairly minimalist approach. This means that while there may be a way to squeeze out a couple fps more with additional mods, the mods listed here should be more than enough for smooth and lag-free gameplay.
 
