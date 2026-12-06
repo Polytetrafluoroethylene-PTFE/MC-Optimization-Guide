@@ -367,12 +367,12 @@ Known issues: None (yet?)
 2. Move the pack to Cleanroom Loader
    - **(Prism/MultiMC)** - Download the latest [Cleanroom Loader MMC instance](https://download.cleanroommc.com) and copy the `minecraft` (or `.minecraft`) folder from the Nomifactory CEu instance to it.
    - **(CurseForge/Modrinth/ATLauncher/GDLauncher)** - Install the Cleanroom Relauncher mod
-3. Update Chibi, Forgelin-Continuous, LibrarianLib-Continuous, VintageFix and UniversalTweaks
+3. Update Chibi, Forgelin-Continuous, GroovyScript, LibrarianLib-Continuous, VintageFix and UniversalTweaks
 4. Remove Clumps
 5. Install Fugue and Scalar Legacy 
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
 
-Known issues: Java 25 causes issues, stick with Java 21 for now.
+Known issues: None (yet?)
 
 </details>
 
