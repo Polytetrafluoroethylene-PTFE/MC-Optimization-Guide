@@ -30,18 +30,19 @@
 ## 1.12.2
 | Mod Loader | Java | Notes |
 |:---:|:---:|:---:|
-| Cleanroom | [Adoptium Java 25] | - |
+| Cleanroom | [Adoptium Java 25] | Use Java 21 for Cleanroom 0.3.x builds, such as the 0.3.24-alpha build required by E2Eu |
 
 ## 1.8.9
 | Mod Loader | Java | Notes |
 |:---:|:---:|:---:|
 | Forge | [Adoptium Java 8] | - |
+| Legacy Fabric | [Adoptium Java 8] | - |
 | Ornithe | [Adoptium Java 25] | Requires [Legacy LWJGL3](https://modrinth.com/mod/moehreag-legacy-lwjgl3) |
 
 ## 1.7.10
 | Mod Loader | Java | Notes |
 |:---:|:---:|:---:|
-| Forge | [Adoptium Java 25] | Requires [LWJGL3ify](https://modrinth.com/mod/lwjgl3ify) | - |
+| Forge | [Adoptium Java 25] | Requires [LWJGL3ify](https://modrinth.com/mod/lwjgl3ify) |
 
 # JVM Arguments
 
@@ -60,19 +61,19 @@ Brief explanation of what these arguments do:
 
 `-XX:+UseG1GC` - Enables the G1 Garbage Collector. G1 is the default since Java 9, so the argument is only necessary on Java 8, as it uses Parallel GC by default, which causes stop-the-world pauses.
 
-`-XX:+UseZGC` - Enables the Z Garbage Collector. It uses more RAM and CPU (lowering throughput) but eliminates GC-related stutters. Only available on Java 17 and above.
+`-XX:+UseZGC` - Enables the Z Garbage Collector. It uses more RAM and CPU (lowering throughput) but eliminates GC-related stutters. Available experimentally on Java 11 and production-ready on Java 15 and above.
 
-`-XX:+ZGenerational` - Makes ZGC generational, significantly improving performance. Only necessary on Java 21, as ZGC is generational by default since Java 23.
+`-XX:+ZGenerational` - Makes ZGC generational, significantly improving performance. Only necessary on Java 21 and 22, as ZGC is generational by default since Java 23.
 
-`-XX:+UseShenandoahGC` - Enables the Shenandoah Garbage Collector. It is a middle-ground between G1GC, providing good throughput, RAM usage, and significantly lowers GC-related stutters.
+`-XX:+UseShenandoahGC` - Enables the Shenandoah Garbage Collector on Java 12 and above (availability depends on the JDK build). It is a middle-ground between G1GC and ZGC, providing good throughput and RAM usage while significantly lowering GC-related stutters. It is not available in Adoptium Java 8.
 
-`-XX:+UnlockExperimentalVMOptions -XX:ShenandoahGCMode=generational` - Makes Shenandoah generational, significantly improving performance.
+`-XX:+UnlockExperimentalVMOptions -XX:ShenandoahGCMode=generational` - Makes Shenandoah generational, significantly improving performance. Only available on Java 24 and above. See the [benchmark warning](/java-n-stuff/java-benchmarks.md#java-benchmarks) before enabling it; it crashed in 4 out of 10 launches during testing.
 
 `-XX:+UseCompactObjectHeaders` - Enables Compact Object Headers. This feature reduces RAM usage and boosts performance a bit, at no cost. Only available on Java 24 and above.
 
-### Additional JVM arguments
+## Additional JVM arguments
 
-`-Djava.locale.providers=JRE` Fixes `NNBSP` characters showing up in DateFormat outputs (e.g. near timestamps) on some versions when using Java 20 or newer.
+`-Djava.locale.providers=JRE` Fixes `NNBSP` characters showing up in DateFormat outputs (e.g. near timestamps) on some versions when using Java 20–22. The legacy `JRE`/`COMPAT` provider was removed in Java 23, so this has no effect on Java 23 or newer.
 
 [Adoptium Java 25]: https://adoptium.net/temurin/releases/?version=25&package=jre
 [Adoptium Java 21]: https://adoptium.net/temurin/releases/?version=21&package=jre

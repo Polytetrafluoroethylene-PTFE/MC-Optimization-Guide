@@ -51,10 +51,10 @@ Known issues: None (yet?)
 2. Update Forge to the latest version
 3. Update Canary, Just Enough Items, ModernFix and Iris & Oculus Flywheel Compat to their latest versions
 4. Remove ForgetMeChunk, Redirector, Rubidium and Rubidium Extras
-5. Make sure you have all of [these mods](/mods-n-stuff/1.18.2.md#fabric) installed and configured accordingly
+5. Make sure you have all of [these mods](/mods-n-stuff/1.18.2.md#forge) installed and configured accordingly
 6. Make sure you're using [the recommended Java version](/java-n-stuff/java-things.md)
 
-Known issues: This pack has a memory leak which causes severe fps drops. Following this guide somewhat mitigates it, but it's not a 100% fix. The only way to fix it is to remove Iris & Oculus Flywheel Compat, which may or may not result in graphical glitches with Create contraptions when shaders are enabled.
+Known issues: This pack has a memory leak which causes severe fps drops. Following this guide somewhat mitigates it, but it's not a complete fix. The only way to fix it is to remove Iris & Oculus Flywheel Compat, which may or may not result in graphical glitches with Create contraptions when shaders are enabled.
 
 </details>
 
