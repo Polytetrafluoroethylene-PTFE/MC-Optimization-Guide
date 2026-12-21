@@ -11,7 +11,6 @@
 4. Remove AI Improvements, Bed Patch, BetterFPS, Diet Hopper, FastWorkbench, Fence Jumper, FoamFix, HelpFixer, Just Enough Items, LibrarianLib, NotEnoughIDs, Quick Leaf Decay, RandomPatches, Shadowfacts' Forgelin, Spark, Toast Control and Unloader
 5. Install Forgelin-Continuous, Fugue, Had Enough Items, LibrarianLib-Continuous, Roughly Enough IDs and Scalar Legacy
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
-7. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
 
 Known issues: None (yet?)
 
@@ -29,7 +28,7 @@ Known issues: None (yet?)
 3. Remove BetterFPS, Clumps, Fast Leaf Decay, Just Enough Items, Quark and SwingThroughGrass
 4. Install Fugue, Had Enough Items, Quark: RotN Edition and Scalar Legacy
 5. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
-6. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
+
 
 Known issues: None (yet?)
 
@@ -48,7 +47,6 @@ Known issues: None (yet?)
 4. Remove BetterFPS, Born in a Barn, Diet Hopper, Fast Leaf Decay, FoamFix, HelpFixer, Just Enough Items, NotEnoughIDs, RandomPatches, Shadowfacts' Forgelin, SwingThroughGrass, Toast Control, Unloader and VanillaFix
 5. Install Forgelin-Continuous, Fugue, Had Enough Items, Roughly Enough IDs and Scalar Legacy 
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
-7. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
 
 Known issues: None (yet?)
 
@@ -67,7 +65,6 @@ Known issues: None (yet?)
 4. Remove AttributeFix, BetterFPS, Fast Leaf Decay, FastFurnace, FastWorkbench, FoamFix, Just Enough Items, JustEnoughIDs, NetherPortalFix, RandomPatches, Shadowfacts' Forgelin, SwingThroughGrass, Toast Control, Unloader and VanillaFix
 5. Install Forgelin-Continuous, Fugue, Had Enough Items, Roughly Enough IDs and Scalar Legacy
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
-7. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
 
 Known issues: None (yet?)
 
@@ -85,7 +82,7 @@ Known issues: None (yet?)
 3. Remove BetterFps, Bigger Packets Please, Clumps, Diet Hopper, Fast Leaf Decay, FastFurnace, FastWorkbench, FoamFix, Just Enough Items, Phospor, Shadowfacts' Forgelin, Toast Control
 4. Install Forgelin-Continous, Fugue, Had Enough Items and Scalar Legacy 
 5. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
-6. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
+
 
 Known issues: None (yet?)
 
@@ -104,7 +101,6 @@ Known issues: None (yet?)
 4. Remove Clumps, ConfigAnytime, FermiumASM, Just Enough Items, MixinBooter, NotEnoughIDs and Spark
 5. Install Fugue, Had Enough Items, Roughly Enough IDs, Flare and Scalar Legacy
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
-7. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
 
 Known issues: None (yet?)
 
@@ -124,7 +120,7 @@ Known issues: None (yet?)
 5. Install Forgelin-Continuous, Fugue, Had Enough Items, LibrarianLib-Continuous, Roughly Enough IDs and Scalar Legacy
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
 7. Go to the instance folder -> scripts -> Recipes -> Misc Recipes.zs, scroll down to `Ankh of Pray` and replace `tombstone:ankh_of_pray` with `tombstone:ankh_of_prayer`
-8. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
+
 
 Known issues: None (yet?)
 
@@ -137,13 +133,13 @@ Known issues: None (yet?)
    
 1. Install the latest version of E2Eu
 2. Move the pack to Cleanroom Loader
-   - **(Prism/MultiMC)** - Download the [Cleanroom Loader 0.3.24-alpha MMC instance](https://github.com/CleanroomMC/Cleanroom/releases/download/0.3.24-alpha/Cleanroom-MMC-instance-0.3.24-alpha.zip) and copy the `minecraft` (or `.minecraft`) folder from the E2Eu instance to it.
-   - **(CurseForge/Modrinth/ATLauncher/GDLauncher)** - Install the Cleanroom Relauncher mod and use the [0.3.24-alpha installer](https://github.com/CleanroomMC/Cleanroom/releases/download/0.3.24-alpha/cleanroom-0.3.24-alpha-installer.jar) instead of the latest version
+   - **(Prism/MultiMC)** - Download the [Cleanroom Loader 0.3.24-alpha MMC instance](https://download.cleanroommc.com) and copy the `minecraft` (or `.minecraft`) folder from the E2Eu instance to it.
+   - **(CurseForge/Modrinth/ATLauncher/GDLauncher)** - Install the Cleanroom Relauncher mod
 3. Update Chibi, Fluidlogged API, Had Enough Items, JEI Utilities, NotEnoughEnergistics, VintageFix and UniversalTweaks
 4. Remove BetterFPS, Clumps, Hesperus, MixinBooter, NotEnoughIDs, Old Java Warning, RandomPatches and Shadowfacts' Forgelin
 5. Install Forgelin-Continuous, Fugue, Roughly Enough IDs and Scalar Legacy
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
-7. Set the Java version to 21 (Cleanroom 0.3.24-alpha requires Java 21; see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
+
  
 Known issues: Newer Cleanroom releases (including 0.3.26-alpha) are incompatible with this pack. Use [Cleanroom 0.3.24-alpha](https://github.com/CleanroomMC/Cleanroom/releases/tag/0.3.24-alpha), which requires Java 21.
 
@@ -162,7 +158,6 @@ Known issues: Newer Cleanroom releases (including 0.3.26-alpha) are incompatible
 4. Remove BetterFPS, Clumps, Diet Hopper, Fast Leaf Decay, FastFurnace, FastWorkbench, FoamFix, Just Enough Items, NetherPortalFix, Phosphor, RandomPatches, Shadowfacts' Forgelin and VanillaFix
 5. Install Forgelin-Continuous, Fugue, Had Enough Items and Scalar Legacy
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
-7. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
 
 Known issues: None (yet?)
 
@@ -183,7 +178,6 @@ Known issues: None (yet?)
 4. Remove Alfheim, BetterFPS, Clumps, FastFurnace, MixinBooter, MixinBootstrap, NotEnoughIDs, Red Core, Shadowfacts' Forgelin
 5. Install Forgelin-Continuous, Fugue and Scalar Legacy 
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
-7. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
 
 Known issues: None (yet?)
 
@@ -202,7 +196,6 @@ Known issues: None (yet?)
 4. Remove AI Improvements, BetterFPS, Bigger Packets Please, Clumps, Diet Hopper, DupeFix Project, FastWorkbench, FoamFix, Just Enough Items, LibrarianLib, Logistics Bridge, MixinBootstrap, Mouse Tweaks, Phosphor, RandomPatches, Shadowfacts' Forgelin, SwingThroughGrass, Toast Control and VanillaFix
 5. Install Forgelin-Continuous, Fugue, Had Enough Items, LibrarianLib-Continuous, Logistics Bridge Extended Life, Mouse Tweaks Unofficial and Scalar Legacy
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
-7. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
 
 Known issues: None (yet?)
 
@@ -220,7 +213,7 @@ Known issues: None (yet?)
 3. Remove AttributeFix, BetterFPS, Born in a Barn, FastFurnace, FastWorkbench, FoamFix, Just Enough Items, Performant, Phosphor, RandomPatches, Not Enough IDs, Surge, ToastControl and Unloader
 4. Install Fugue, Had Enough Items, Roughly Enough IDs and Scalar Legacy
 5. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly 
-6. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
+
 
 Known issues: None (yet?)
 
@@ -240,7 +233,7 @@ Known issues: None (yet?)
 5. Install Forgelin-Continuous, Fugue, Mouse Tweaks Unofficial, Quark: RotN Edition and Scalar Legacy
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly 
 7. Add `net.malisis.ddb.BlockPack` to `S:Reflection Patch Target List` in `fugue.cfg`
-8. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
+
 
 Known issues: None (yet?)
 
@@ -259,7 +252,6 @@ Known issues: None (yet?)
 4. Remove BetterFPS, FastFurnace, FastWorkbench, FoamFix, LibrarianLib, NotEnoughIDs, Performant, RandomPatches, Shadowfacts' Forgelin, Spark, Surge and SwingThroughGrass
 5. Install Forgelin-Continuous, Fugue, LibrarianLib-Continuous, Roughly Enough IDs and Scalar Legacy
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly 
-7. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
 
 Known issues: None (yet?)
 
@@ -279,7 +271,7 @@ Known issues: None (yet?)
 5. Install Forgelin-Continuous, Fugue, Roughly Enough IDs and Scalar Legacy
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly (**NOTE:** You MUST set `mixin.dynamic_resources` to `false` in vintagefix.properties as well as `Parallel Model Loader` in stellar_core.cfg, otherwise the game won't load or you'll get performance issues)
 7. Set Mipmap levels to 4 in the settings
-8. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
+
 
 Known issues: None (yet?)
 
@@ -298,7 +290,6 @@ Known issues: None (yet?)
 4. Remove AI Reducer, AI Improvements, AttributeFix, BetterFPS, ErebusFix, FastWorkbench, FoamFix, Just Enough Items, NotEnoughIDs, OldJavaWarning, Phosphor, RandomPatches, Save My Stronghold!, Shadowfacts' Forgelin, SwingThroughGrass and VanillaFix
 5. Install Forgelin-Continuous, Fugue, Had Enough Items, Roughly Enough IDs and Scalar Legacy
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
-7. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
 
 Known issues: None (yet?)
 
@@ -317,7 +308,6 @@ Known issues: None (yet?)
 4. Remove AI Improvements, AttributeFix, BetterFPS, Clumps, FastWorkbench, FoamFix, Just Enough Items, NetherPortalFix, NotEnoughIDs, OldJavaWarning, Phosphor, RandomPatches, Shadowfacts' Forgelin, SwingThroughGrass and VanillaFix
 5. Install Forgelin-Continuous, Fugue, Had Enough Items, Roughly Enough IDs and Scalar Legacy
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
-7. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
 
 Known issues: None (yet?)
 
@@ -335,7 +325,7 @@ Known issues: None (yet?)
 3. Update Chibi, EntityCulling, Fugue, ReachFix, Red Core, RenderLib, Naughthirium, Nothirium, VintageFix and UniversalTweaks
 4. Remove ConfigAnytime, MixinBooter and MixinBootstrap
 5. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
-6. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
+
 
 Known issues: Updating Alfheim to 1.6 causes crashes when displaying MMCE multiblocks in HEI, so stick with Alfheim 1.5 for now.
 
@@ -354,7 +344,6 @@ Known issues: Updating Alfheim to 1.6 causes crashes when displaying MMCE multib
 4. Remove Bed Patch, BetterFPS, Clumps, Diet Hopper, Fast Leaf Decay, FastWorkbench, FoamFix, Just Enough Items, NetherPortalFix, NotEnoughIDs, RandomPatches, Shadowfacts' Forgelin and ToastControl
 5. Install Forgelin-Continuous, Fugue, Had Enough Items, Roughly Enough IDs and Scalar Legacy
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
-7. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
 
 Known issues: None (yet?)
 
@@ -373,7 +362,6 @@ Known issues: None (yet?)
 4. Remove AI Improvements, AttributeFix, BetterFPS, Clumps, Diet Hopper, Duplicate Entity UUID Fix, Fast Leaf Decay, FastFurnace, FastWorkbench, Fence Jumper, FoamFix, Give me back my HP!, MixinBooter, MixinBootstrap, NotEnoughIDs, Phosphor, RandomPatches, Shadowfacts' Forgelin, Surge, SwingThroughGrass, ToastControl, VanillaFix,
 5. Install Forgelin-Continuous, Fugue, Roughly Enough IDs and Scalar Legacy
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
-7. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
 
 Known issues: None (yet?)
 
@@ -392,7 +380,6 @@ Known issues: None (yet?)
 4. Remove Clumps
 5. Install Fugue and Scalar Legacy 
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
-7. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
 
 Known issues: Java 25 causes issues, stick with Java 21 for now.
 
@@ -410,9 +397,9 @@ Known issues: Java 25 causes issues, stick with Java 21 for now.
 3. Remove AttributeFix, BetterFPS, Diet Hopper, FastWorkbench, Fence Jumper, FoamFix, Just Enough Items, Not Enough IDs, Phosphor, Quark, RandomPatches, Shadowfacts' Forgelin and Toast Control
 4. Install Forgelin-Continuous, Fugue, Had Enough Items, Quark: RotN Edition, Roughly Enough IDs and Scalar Legacy
 5. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
-6. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
 
-Known issues: Dimensional cake rendering is slightly broken with Nothirium, some items aren't hidden in HEI ([caused by Chibi](https://www.curseforge.com/minecraft/mc-mods/chibi), not worth removing the mod given the performance improvement it brings)
+
+Known issues: Dimensional cake rendering is slightly broken with Nothirium, some items aren't hidden in HEI ([caused by Chibi](https://github.com/LoliKingdom/LoliASM/issues/263), not worth removing the mod given the performance improvement it brings)
 
 </details>
 
@@ -429,7 +416,6 @@ Known issues: Dimensional cake rendering is slightly broken with Nothirium, some
 4. Remove Alfheim, ConfigAnytime, EntityCulling (by Meldexun), FermiumASM, FermiumBooter, MixinBooter, MixinBootstrap, Mixin Compatibility and Red Core
 5. Install FermiumBooterDepoliticization, Fugue and Scalar Legacy
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
-7. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
 
 Known issues: Doesn't work with Java 25, so stick with Java 21 for now.
 
@@ -448,7 +434,6 @@ Known issues: Doesn't work with Java 25, so stick with Java 21 for now.
 4. Remove AI Improvements, AttributeFix, Better Burning, BetterFPS, Born in a Barn, Clumps, EntityCulling, Fast Leaf Decay, FoamFix, Ido, Just Enough Items, LagGoggles, Mixin Compatibility, MixinBooter, MixinBootstrap, NotEnoughIDs, Performant, Phosphor, RandomPatches, Save My Stronghold!, Shadowfacts' Forgelin, Surge, SwingThroughGrass and TickCentral
 5. Install Aqua Acrobatics, Forgelin-Continuous, Fugue, Had Enough Items, Roughly Enough IDs and Scalar Legacy
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
-7. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
 
 Known issues: None (yet?)
 
@@ -467,7 +452,6 @@ Known issues: None (yet?)
 4. Remove AttributeFix, Born in a Barn, BreakBedBegone, Block Overlay Fix, Entity Culling (by Meldexun), FoamFix, Frame Void Patch, HelpFixer, Just Enough Items, LibrarianLib, MixinBootstrap, MixinCompatibility, Quark, Phosphor, PortalDupeBegone, Shadowfacts' Forgelin, Spark, Surge and Toast Control
 5. Install Forgelin-Continuous, Fugue, Had Enough Items, LibrarianLib-Continuous, Quark: RotN Edition and Scalar Legacy
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
-7. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
 
 Known issues: None (yet?)
 
@@ -485,7 +469,7 @@ Known issues: None (yet?)
 3. Remove AttributeFix, Born in a Barn, BreakBedBegone, Block Overlay Fix, Entity Culling (by Meldexun), FermiumASM, FermiumBooter, FileDirector, FoamFix, Food Fix, Frame Void Patch, HelpFixer, Just Enough Items, LibrarianLib, Quark, Phosphor, PhosphorCrashFix, PortalDupeBegone, Shadowfacts' Forgelin, Spark, Surge and Toast Control
 4. Install FermiumBooterDepoliticization, Forgelin-Continuous, Fugue, Had Enough Items, LibrarianLib-Continuous, Quark: RotN Edition and Scalar Legacy
 5. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
-6. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
+
 
 Known issues: None (yet?)
 
@@ -504,7 +488,6 @@ Known issues: None (yet?)
 4. Remove BetterFPS, Clumps, FastFurnace, FastWorkbench, FoamFix, JustEnoughIDs, Just Enough Items, JourneyMapStages, Quick Leaf Decay, RandomPatches, Shadowfacts' Forgelin, Swing Through Grass and Toast Control
 5. Install Forgelin-Continuous, Fugue, Had Enough Items, JourneyMapStages Continuation, Roughly Enough IDs and Scalar Legacy
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly (**NOTE:** You MUST set `mixin.dynamic_resources` to `false` in vintagefix.properties as well as `Parallel Model Loader` in stellar_core.cfg, otherwise the game won't load or you'll get missing textures)
-7. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
 
 Known issues: None (yet?)
 
@@ -524,7 +507,7 @@ Known issues: None (yet?)
 5. Remove Clumps, FastFurnace, FastWorkbench, FoamFix, Just Enough Items, Mercurius, Shadowfacts' Forgelin, Surge, SwingThroughGrass, and Toast Control 
 6. Install Forgelin-Continuous, Fugue, Had Enough Items and Scalar Legacy
 7. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
-8. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
+
 
 Known issues: None (yet?)
 
@@ -543,7 +526,6 @@ Known issues: None (yet?)
 4. Remove AttributeFix, BetterFPS, Fast Leaf Decay, FoamFix, Just Enough Items, Just Enough IDs, Mercurius, Old Java Warning, Shadowfacts' Forgelin and Toast Control
 5. Install Forgelin-Continuous, Fugue, Had Enough Items, Roughly Enough IDs and Scalar Legacy
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
-7. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
 
 Known issues: None (yet?)
 
@@ -562,7 +544,6 @@ Known issues: None (yet?)
 4. Remove AttributeFix, BetterFPS, Fast Leaf Decay, FastFurnace, FastWorkbench, FoamFix, Fullscreen Windowed, Just Enough Items, RandomPatches, Shadowfacts' Forgelin, Toast Control and VanillaFix
 5. Install Forgelin-Continuous, Fugue, Had Enough Items and Scalar Legacy 
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
-7. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
 
 Known issues: None (yet?)
 
@@ -600,7 +581,6 @@ Known issues: None (yet?)
 4. Remove Clumps, Diet Hopper, FastWorkbench and Just Enough Items
 5. Install Fugue, Had Enough Items and Scalar Legacy 
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
-7. Set the Java version to 25 (see [Picking a Java version](/java-n-stuff/java-things.md#picking-a-java-version))
 
 Known issues: None (yet?)
 

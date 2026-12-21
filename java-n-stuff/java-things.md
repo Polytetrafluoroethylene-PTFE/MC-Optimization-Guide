@@ -30,7 +30,7 @@
 ## 1.12.2
 | Mod Loader | Java | Notes |
 |:---:|:---:|:---:|
-| Cleanroom | [Adoptium Java 25] | Use Java 21 for Cleanroom 0.3.x builds, such as the 0.3.24-alpha build required by E2Eu |
+| Cleanroom | [Adoptium Java 25] |
 
 ## 1.8.9
 | Mod Loader | Java | Notes |
@@ -65,7 +65,7 @@ Brief explanation of what these arguments do:
 
 `-XX:+ZGenerational` - Makes ZGC generational, significantly improving performance. Only necessary on Java 21 and 22, as ZGC is generational by default since Java 23.
 
-`-XX:+UseShenandoahGC` - Enables the Shenandoah Garbage Collector on Java 12 and above (availability depends on the JDK build). It is a middle-ground between G1GC and ZGC, providing good throughput and RAM usage while significantly lowering GC-related stutters. It is not available in Adoptium Java 8.
+`-XX:+UseShenandoahGC` - Enables the Shenandoah Garbage Collector on Java 12 and above (availability depends on the JDK build). It is a middle-ground between G1GC and ZGC, providing good throughput and RAM usage while significantly lowering GC-related stutters.
 
 `-XX:+UnlockExperimentalVMOptions -XX:ShenandoahGCMode=generational` - Makes Shenandoah generational, significantly improving performance. Only available on Java 24 and above. See the [benchmark warning](/java-n-stuff/java-benchmarks.md#java-benchmarks) before enabling it; it crashed in 4 out of 10 launches during testing.
 

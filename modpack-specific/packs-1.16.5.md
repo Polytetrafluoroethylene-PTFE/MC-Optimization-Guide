@@ -23,7 +23,6 @@ Known issues: None (yet?)
 3. Update FerriteCore and Just Enough Items to their latest versions
 4. Remove Halogen (Sodium Reforged)
 5. Make sure you have all of [these mods](/mods-n-stuff/1.16.5.md) installed and configured accordingly
-6. Set the Java version to 21 and add [these jvm arguments](https://github.com/embeddedt/ModernFix/wiki/1.16---required-arguments-for-Java-17)
 
 Known issues: None (yet?)
 
@@ -39,7 +38,7 @@ Known issues: None (yet?)
 3. Remove Rubidium, Performant and Magnesium Extras
 4. Update Oculus
 5. Make sure you have all of [these mods](/mods-n-stuff/1.16.5.md) installed and configured accordingly
-6. Set the Java version to 21 and add [these jvm arguments](https://github.com/embeddedt/ModernFix/wiki/1.16---required-arguments-for-Java-17)
+
 
 Known issues: Enabling `Dynamic Resources` in ModernFix's settings prevents the game from loading.
 
@@ -162,7 +161,7 @@ Known issues: None (yet?)
 3. Update JEI to the latest version
 4. Make sure you have all of [these mods](/mods-n-stuff/1.16.5.md) installed and configured accordingly
 5. Set `mixin.perf.skip_first_datapack_reload` to `false` in ModernFix's config file (otherwise the game won't launch)
-6. Set the Java version to 21 and add [these jvm arguments](https://github.com/embeddedt/ModernFix/wiki/1.16---required-arguments-for-Java-17)
+
 
 Known issues: None (yet?)
 
