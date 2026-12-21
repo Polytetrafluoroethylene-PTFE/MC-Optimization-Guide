@@ -13,7 +13,7 @@ Known issues: None (yet?)
 
 ## Crazy Craft 3.0
 
-1. Create a Crazy Craft 3.0 instance (the official way is downloading the pack via the Voidswrath launcher, then copying all files to a 1.7.10 Prism instance, but there are other ways, eg. via the Technic launcher)
+1. Create a Crazy Craft 3.0 instance (the official way is downloading the pack via the Voidswrath launcher, then copying all files to a 1.7.10 Prism instance, but there are other ways, e.g. via the Technic launcher)
 2. Remove Adventure Backpack, Carpenter's Blocks, Chisel, CodeChickenCore, CodeChickenLib, NEI Addons, NotEnoughItems, Mine & Blade Battlegear 2 and Opis
 3. Install Unofficial/GTNH versions of Adventure Backpack, Carpenter's Blocks, Chisel, CodeChickenCore, NEI Addons, NotEnoughItems and Mine & Blade Battlegear 2 (some of them are on CurseForge/Modrinth, some are only on GitHub)
 4. Update Morph and iChun Util

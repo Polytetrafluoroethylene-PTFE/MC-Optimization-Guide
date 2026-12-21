@@ -5,7 +5,7 @@ Here are some Java benchmarks I conducted in my free time.
 Test system specs:
 
 - AMD Ryzen 7 9800X3D
-- NVIDEA GeForce RTX 4080 SUPER (Driver 591.74)
+- NVIDIA GeForce RTX 4080 SUPER (Driver 591.74)
 - ASUS TUF GAMING X870-PLUS WIFI
 - RAM Corsair Vengeance DDR5 6000MHz 32GB 2x16GB CL30
 - Kioxia Exceria Plus G3 2TB

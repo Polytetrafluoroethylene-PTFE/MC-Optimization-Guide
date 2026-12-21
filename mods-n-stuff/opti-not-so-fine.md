@@ -7,5 +7,5 @@ As you may have noticed, OptiFine is not present on any of the lists. Now, [this
 - It tends to increase loading times, especially in modded environments [[1]](https://www.reddit.com/r/feedthebeast/comments/o6tbhr/optifine_and_loading_times/) [[2]](https://www.reddit.com/r/feedthebeast/comments/nd29v5/does_optifine_slow_the_load_time_for_anyone/)
 - It takes really long to update to newer versions of Minecraft
 - There are better performance boosting mods out there 
-- Some of its' features can break certain game mechanics (for example Fast Math or Smooth World) [[1]](https://www.reddit.com/r/Optifine/comments/13l8vxe/does_fast_rended_and_fast_math_break_world_gen/) [[2]](https://github.com/sp614x/optifine/issues/5583) [[3]](https://www.reddit.com/r/Minecraft/comments/4m9o6m/psa_if_you_are_planning_to_use_optifine_in_a/)
+- Some of its features can break certain game mechanics (for example Fast Math or Smooth World) [[1]](https://www.reddit.com/r/Optifine/comments/13l8vxe/does_fast_rended_and_fast_math_break_world_gen/) [[2]](https://github.com/sp614x/optifine/issues/5583) [[3]](https://www.reddit.com/r/Minecraft/comments/4m9o6m/psa_if_you_are_planning_to_use_optifine_in_a/)
 - Some shaders are dropping OptiFine support in favor of Iris.

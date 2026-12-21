@@ -9,8 +9,8 @@
    - **(CurseForge/Modrinth/ATLauncher/GDLauncher)** - Install the Cleanroom Relauncher mod
 3. Update EnderCore and Ender IO
 4. Remove AI Improvements, Bed Patch, BetterFPS, Diet Hopper, FastWorkbench, Fence Jumper, FoamFix, HelpFixer, Just Enough Items, LibrarianLib, NotEnoughIDs, Quick Leaf Decay, RandomPatches, Shadowfacts' Forgelin, Spark, Toast Control and Unloader
-4. Install Forgelin-Continuous, Fugue, Had Enough Items, LibrarianLib-Continuous, Roughly Enough IDs and Scalar Legacy
-5. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
+5. Install Forgelin-Continuous, Fugue, Had Enough Items, LibrarianLib-Continuous, Roughly Enough IDs and Scalar Legacy
+6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
 
 Known issues: None (yet?)
 
@@ -28,6 +28,7 @@ Known issues: None (yet?)
 3. Remove BetterFPS, Clumps, Fast Leaf Decay, Just Enough Items, Quark and SwingThroughGrass
 4. Install Fugue, Had Enough Items, Quark: RotN Edition and Scalar Legacy
 5. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
+
 
 Known issues: None (yet?)
 
@@ -82,6 +83,7 @@ Known issues: None (yet?)
 4. Install Forgelin-Continous, Fugue, Had Enough Items and Scalar Legacy 
 5. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
 
+
 Known issues: None (yet?)
 
 </details>
@@ -119,6 +121,7 @@ Known issues: None (yet?)
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
 7. Go to the instance folder -> scripts -> Recipes -> Misc Recipes.zs, scroll down to `Ankh of Pray` and replace `tombstone:ankh_of_pray` with `tombstone:ankh_of_prayer`
 
+
 Known issues: None (yet?)
 
 </details>
@@ -130,14 +133,15 @@ Known issues: None (yet?)
    
 1. Install the latest version of E2Eu
 2. Move the pack to Cleanroom Loader
-   - **(Prism/MultiMC)** - Download the latest [Cleanroom Loader MMC instance](https://download.cleanroommc.com) and copy the `minecraft` (or `.minecraft`) folder from the E2Eu instance to it.
+   - **(Prism/MultiMC)** - Download the [Cleanroom Loader 0.3.24-alpha MMC instance](https://download.cleanroommc.com) and copy the `minecraft` (or `.minecraft`) folder from the E2Eu instance to it.
    - **(CurseForge/Modrinth/ATLauncher/GDLauncher)** - Install the Cleanroom Relauncher mod
 3. Update Chibi, Fluidlogged API, Had Enough Items, JEI Utilities, NotEnoughEnergistics, VintageFix and UniversalTweaks
 4. Remove BetterFPS, Clumps, Hesperus, MixinBooter, NotEnoughIDs, Old Java Warning, RandomPatches and Shadowfacts' Forgelin
 5. Install Forgelin-Continuous, Fugue, Roughly Enough IDs and Scalar Legacy
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
+
  
-Known issues: Doesn't work on latest Cleanroom (0.3.26), use 0.3.24 for now.
+Known issues: Newer Cleanroom releases (including 0.3.26-alpha) are incompatible with this pack. Use [Cleanroom 0.3.24-alpha](https://github.com/CleanroomMC/Cleanroom/releases/tag/0.3.24-alpha), which requires Java 21.
 
 </details>
 
@@ -151,13 +155,13 @@ Known issues: Doesn't work on latest Cleanroom (0.3.26), use 0.3.24 for now.
    - **(Prism/MultiMC)** - Download the latest [Cleanroom Loader MMC instance](https://download.cleanroommc.com) and copy the `minecraft` (or `.minecraft`) folder from the FTB Academy instance to it.
    - **(CurseForge/Modrinth/ATLauncher/GDLauncher)** - Install the Cleanroom Relauncher mod
 3. Update Chisel, Dynamic Trees, Dynamic Trees - Traverse, JourneyMap (to 5.7.1p3) and MineTogether
-4. Remove BetterFPS, Clumps, Diet Hopper, Fast Leaf Decay, FastFurance, FastWorkbench, FoamFix, Just Enough Items, NetherPortalFix, Phosphor, RandomPatches, Shadowfacts' Forgelin and VanillaFix
+4. Remove BetterFPS, Clumps, Diet Hopper, Fast Leaf Decay, FastFurnace, FastWorkbench, FoamFix, Just Enough Items, NetherPortalFix, Phosphor, RandomPatches, Shadowfacts' Forgelin and VanillaFix
 5. Install Forgelin-Continuous, Fugue, Had Enough Items and Scalar Legacy
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
 
 Known issues: None (yet?)
 
-**Note:** In the latest version of FTB Academy (1.4.1) Dynamic Trees and Dynamic Trees - Traverse are not included in the mods list due to them being deleted as of version 1.2. Also do not forget to remove FTB Auxilium otherwise your game will crash om startup.
+**Note:** In the latest version of FTB Academy (1.4.1) Dynamic Trees and Dynamic Trees - Traverse are not included in the mods list due to them being deleted as of version 1.2. Also do not forget to remove FTB Auxilium otherwise your game will crash on startup.
 
 </details>
 
@@ -210,6 +214,7 @@ Known issues: None (yet?)
 4. Install Fugue, Had Enough Items, Roughly Enough IDs and Scalar Legacy
 5. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly 
 
+
 Known issues: None (yet?)
 
 </details>
@@ -228,6 +233,7 @@ Known issues: None (yet?)
 5. Install Forgelin-Continuous, Fugue, Mouse Tweaks Unofficial, Quark: RotN Edition and Scalar Legacy
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly 
 7. Add `net.malisis.ddb.BlockPack` to `S:Reflection Patch Target List` in `fugue.cfg`
+
 
 Known issues: None (yet?)
 
@@ -265,6 +271,7 @@ Known issues: None (yet?)
 5. Install Forgelin-Continuous, Fugue, Roughly Enough IDs and Scalar Legacy
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly (**NOTE:** You MUST set `mixin.dynamic_resources` to `false` in vintagefix.properties as well as `Parallel Model Loader` in stellar_core.cfg, otherwise the game won't load or you'll get performance issues)
 7. Set Mipmap levels to 4 in the settings
+
 
 Known issues: None (yet?)
 
@@ -316,7 +323,9 @@ Known issues: None (yet?)
    - **(Prism/MultiMC)** - Download the latest [Cleanroom Loader MMC instance](https://download.cleanroommc.com) and copy the `minecraft` (or `.minecraft`) folder from the MeatballCraft, Dimensional Ascension instance to it.
    - **(CurseForge/Modrinth/ATLauncher/GDLauncher)** - Install the Cleanroom Relauncher mod
 3. Update Chibi, EntityCulling, Fugue, ReachFix, Red Core, RenderLib, Naughthirium, Nothirium, VintageFix and UniversalTweaks
-4. Remove ConfigAnytime and MixinBooter
+4. Remove ConfigAnytime, MixinBooter and MixinBootstrap
+5. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
+
 
 Known issues: Updating Alfheim to 1.6 causes crashes when displaying MMCE multiblocks in HEI, so stick with Alfheim 1.5 for now.
 
@@ -389,6 +398,7 @@ Known issues: None (yet?)
 4. Install Forgelin-Continuous, Fugue, Had Enough Items, Quark: RotN Edition, Roughly Enough IDs and Scalar Legacy
 5. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
 
+
 Known issues: Dimensional cake rendering is slightly broken with Nothirium, some items aren't hidden in HEI ([caused by Chibi](https://github.com/LoliKingdom/LoliASM/issues/263), not worth removing the mod given the performance improvement it brings)
 
 </details>
@@ -452,13 +462,14 @@ Known issues: None (yet?)
 <details>
   <summary>Click to see instructions</summary>
    
-1. Install the latest version of RLCraft
+1. Install the latest version of RLCraft Dregora
 2. Move the pack to Cleanroom Loader
    - **(Prism/MultiMC)** - Download the latest [Cleanroom Loader MMC instance](https://download.cleanroommc.com) and copy the `minecraft` (or `.minecraft`) folder from the RLCraft Dregora instance to it.
    - **(CurseForge/Modrinth/ATLauncher/GDLauncher)** - Install the Cleanroom Relauncher mod
 3. Remove AttributeFix, Born in a Barn, BreakBedBegone, Block Overlay Fix, Entity Culling (by Meldexun), FermiumASM, FermiumBooter, FileDirector, FoamFix, Food Fix, Frame Void Patch, HelpFixer, Just Enough Items, LibrarianLib, Quark, Phosphor, PhosphorCrashFix, PortalDupeBegone, Shadowfacts' Forgelin, Spark, Surge and Toast Control
 4. Install FermiumBooterDepoliticization, Forgelin-Continuous, Fugue, Had Enough Items, LibrarianLib-Continuous, Quark: RotN Edition and Scalar Legacy
 5. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
+
 
 Known issues: None (yet?)
 
@@ -474,7 +485,7 @@ Known issues: None (yet?)
    - **(Prism/MultiMC)** - Download the latest [Cleanroom Loader MMC instance](https://download.cleanroommc.com) and copy the `minecraft` (or `.minecraft`) folder from the SevTech: Ages instance to it.
    - **(CurseForge/Modrinth/ATLauncher/GDLauncher)** - Install the Cleanroom Relauncher mod
 3. Update Better Foliage, Bookshelf, ConnectedTexturesMod, Chisel, CraftTweaker, JourneyMap (to 5.7.1p3), Ore Stages, and The Twilight Forest
-4. Remove BetterFPS, Clumps, FastFurance, FastWorkbench, FoamFix, JustEnoughIDs, Just Enough Items, JourneyMapStages, Quick Leaf Decay, RandomPatches, Shadowfacts' Forgelin, Swing Through Grass and Toast Control
+4. Remove BetterFPS, Clumps, FastFurnace, FastWorkbench, FoamFix, JustEnoughIDs, Just Enough Items, JourneyMapStages, Quick Leaf Decay, RandomPatches, Shadowfacts' Forgelin, Swing Through Grass and Toast Control
 5. Install Forgelin-Continuous, Fugue, Had Enough Items, JourneyMapStages Continuation, Roughly Enough IDs and Scalar Legacy
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly (**NOTE:** You MUST set `mixin.dynamic_resources` to `false` in vintagefix.properties as well as `Parallel Model Loader` in stellar_core.cfg, otherwise the game won't load or you'll get missing textures)
 
@@ -497,6 +508,7 @@ Known issues: None (yet?)
 6. Install Forgelin-Continuous, Fugue, Had Enough Items and Scalar Legacy
 7. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
 
+
 Known issues: None (yet?)
 
 </details>
@@ -510,7 +522,7 @@ Known issues: None (yet?)
 2. Move the pack to Cleanroom Loader
    - **(Prism/MultiMC)** - Download the latest [Cleanroom Loader MMC instance](https://download.cleanroommc.com) and copy the `minecraft` (or `.minecraft`) folder from the StoneBlock instance to it.
    - **(CurseForge/Modrinth/ATLauncher/GDLauncher)** - Install the Cleanroom Relauncher mod
-3. Update Flux Networks, Simply Jetpacks 2 and Solar Flux Reborn to their lastest versions
+3. Update Flux Networks, Simply Jetpacks 2 and Solar Flux Reborn to their latest versions
 4. Remove AttributeFix, BetterFPS, Fast Leaf Decay, FoamFix, Just Enough Items, Just Enough IDs, Mercurius, Old Java Warning, Shadowfacts' Forgelin and Toast Control
 5. Install Forgelin-Continuous, Fugue, Had Enough Items, Roughly Enough IDs and Scalar Legacy
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
@@ -528,7 +540,7 @@ Known issues: None (yet?)
 2. Move the pack to Cleanroom Loader
    - **(Prism/MultiMC)** - Download the latest [Cleanroom Loader MMC instance](https://download.cleanroommc.com) and copy the `minecraft` (or `.minecraft`) folder from the StoneBlock 2 instance to it.
    - **(CurseForge/Modrinth/ATLauncher/GDLauncher)** - Install the Cleanroom Relauncher mod
-3. Update Chisel, ConnectedTexturesMod, Flux Networks, HammerCore (HammerLib), MineTogether and Simply Jetpacks 2 to their lastest versions
+3. Update Chisel, ConnectedTexturesMod, Flux Networks, HammerCore (HammerLib), MineTogether and Simply Jetpacks 2 to their latest versions
 4. Remove AttributeFix, BetterFPS, Fast Leaf Decay, FastFurnace, FastWorkbench, FoamFix, Fullscreen Windowed, Just Enough Items, RandomPatches, Shadowfacts' Forgelin, Toast Control and VanillaFix
 5. Install Forgelin-Continuous, Fugue, Had Enough Items and Scalar Legacy 
 6. Make sure you have all of [these mods](/mods-n-stuff/1.12.2.md) installed and configured accordingly
