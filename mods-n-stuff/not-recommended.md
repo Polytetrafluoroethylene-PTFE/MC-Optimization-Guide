@@ -93,6 +93,7 @@ This list assumes that you're already using every mod this guide recommends. Fur
 | FastEvent | Negligible performance improvement, abandoned |
 | Faster Random | Breaks Vanilla Parity |
 | FeyTweaks | Mostly redundant with ImmediatelyFast |
+| Fly's Adrenaline | Redundant with FastChunkGen |
 | FPS Boost | Fake mod, doesn't provide any performance improvements |
 | GPUTape/VideoTape | Doesn't actually fix VRAM leaks |
 | HariChunk | No significant improvements over C2ME |
