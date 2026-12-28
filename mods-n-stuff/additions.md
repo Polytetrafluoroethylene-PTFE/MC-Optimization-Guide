@@ -16,6 +16,7 @@ This doesn't mean you should just install all of them. Only use the ones you nee
 | Clumps | Clumps XP Orbs together, reducing lag | Fabric, NeoForge | Server |
 | Create Better FPS | Improves fps when using shaders around Create contraptions. Doesn't work as well as Vanillin, but has better shader compatibility | NeoForge | Client |
 | Debugify | Fixes various bugs | Fabric | Both |
+| Faster Iris Shadow Mapper | Improves fps with shaders in some instances | Fabric, NeoForge | Client |
 | Flerovium | Speeds up item rendering | NeoForge | Client |
 | Gnetum | Distributes HUD updates over multiple frames which improves performance | Fabric, NeoForge | Client |
 | Immersive Optimization | Improves TPS, but may differ from Vanilla slightly | Fabric, NeoForge | Server |
@@ -46,6 +47,7 @@ This doesn't mean you should just install all of them. Only use the ones you nee
 | Clumps | Clumps XP Orbs together, reducing lag | Fabric, Forge | Server |
 | Create Better FPS | Improves fps when using shaders around Create contraptions. Doesn't work as well as Vanillin, but has better shader compatibility | Fabric, Forge | Client |
 | Debugify | Fixes various bugs | Fabric | Both |
+| Faster Iris Shadow Mapper | Improves fps with shaders in some instances | Fabric, Forge | Client |
 | Flerovium | Speeds up item rendering | Forge | Client |
 | Gnetum | Distributes HUD updates over multiple frames which improves performance | Forge | Client |
 | Immersive Optimization | Improves TPS, but may differ from Vanilla slightly | Fabric, Forge | Server |
