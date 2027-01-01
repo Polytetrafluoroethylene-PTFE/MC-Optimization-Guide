@@ -40,6 +40,7 @@ This list assumes that you're already using every mod this guide recommends. Fur
 | lazy-language-loader | Redundant with Language Reload |
 | Methane | Disables light calculations, breaks Vanilla parity, incompatible with ScalableLux |
 | Moonrise | Compatibility issues | 
+| Noise Boost | Vibecoded fork of Fast Noise |
 | Noisium/NoisiumForked | No performance improvement, abandoned |
 | Noisiumed | AI-generated fork of Noisium. See above |
 | No See, No Tick | Redundant as Vanilla has a simulation distance option |
@@ -104,6 +105,7 @@ This list assumes that you're already using every mod this guide recommends. Fur
 | Legendary Block Entities | Redundant with Optimized Block Entities |
 | MemoryLeakFix | Redundant, Mojang fixed most of the memory leaks |
 | Methane | Disables light calculations, breaks Vanilla parity, incompatible with Starlight |
+| Noise Boost | Vibecoded fork of Fast Noise |
 | Noisium/NoisiumForked | No performance improvement, abandoned |
 | No See, No Tick | Redundant as Vanilla has a simulation distance option |
 | OptiFine | [Various reasons](opti-not-so-fine.md) |
@@ -170,6 +172,7 @@ This list assumes that you're already using every mod this guide recommends. Fur
 | lazy-language-loader | Redundant with Language Reload |
 | Lightspeed | Redundant with ModernFix |
 | Methane | Disables light calculations, breaks Vanilla parity, incompatible with Starlight |
+| Noise Boost | Vibecoded fork of Fast Noise |
 | Noisium (Unofficial Port) | No performance improvement, abandoned |
 | No See, No Tick | Redundant as Vanilla has a simulation distance option |
 | OptiFine | [Various reasons](opti-not-so-fine.md) |
